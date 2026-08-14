@@ -237,7 +237,6 @@ export function LandingPage() {
                 <span className="srOnly">{question.prompt}</span>
                 <input
                   autoComplete="off"
-                  autoFocus
                   maxLength={160}
                   onChange={(event) => setDemoAnswer(event.target.value)}
                   placeholder={question.hint}
