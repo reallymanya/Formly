@@ -4,6 +4,30 @@ Formly is a full-stack, Typeform-inspired conversational form builder. Creators 
 
 The application is built with Next.js and TypeScript on the frontend, FastAPI and SQLAlchemy on the backend, and SQLite for persistence. It assumes one default signed-in creator so the assignment can focus on the builder, respondent experience, database design, and API architecture.
 
+## Live application
+
+- **Frontend:** [formly-tau.vercel.app](https://formly-tau.vercel.app)
+- **API health:** [formly-backend-production.up.railway.app/api/v1/health](https://formly-backend-production.up.railway.app/api/v1/health)
+- **Interactive API documentation:** [formly-backend-production.up.railway.app/docs](https://formly-backend-production.up.railway.app/docs)
+
+## Product tour
+
+### Landing page
+
+![Formly landing page](docs/screenshots/landing.png)
+
+### Creator workspace
+
+![Formly creator workspace with published forms](docs/screenshots/workspace.png)
+
+### Form builder
+
+![Formly three-pane form builder with Form Health](docs/screenshots/builder.png)
+
+### Response dashboard
+
+![Formly response summaries and analytics](docs/screenshots/results.png)
+
 ## Current feature status
 
 ### Implemented
@@ -70,6 +94,7 @@ Formly/
 │   │   └── seed.py             # Repeatable demonstration data
 │   ├── migrations/             # Alembic migration history
 │   └── tests/                  # API and service integration tests
+├── docs/screenshots/           # README product walkthrough images
 ├── .gitignore
 └── README.md
 ```
