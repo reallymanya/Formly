@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "conversational-form-api"
+version = "0.1.0"
+description = "FastAPI backend for the conversational form builder"
+requires-python = ">=3.11"
+dependencies = [
+  "alembic>=1.16,<2",
+  "fastapi>=0.139,<0.140",
+  "pydantic-settings>=2.10,<3",
+  "sqlalchemy>=2.0.51,<2.1",
+  "uvicorn[standard]>=0.35,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "httpx>=0.28,<1",
+  "pytest>=8.4,<9",
+  "ruff>=0.12,<1",
+]
+
+[project.scripts]
+formly-seed = "app.seed:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]

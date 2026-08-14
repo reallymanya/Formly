@@ -1,0 +1,35 @@
+.DS_Store
+.env
+.env.local
+
+# Python environments and generated files
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.py[cod]
+*.egg-info/
+*.sqlite3
+.coverage
+htmlcov/
+
+# Frontend dependencies and build output
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Local QA captures and temporary renders
+tmp/
+frontend/artifacts/
+frontend/design-qa.md
+
+# Assignment/reference material kept locally only
+*.pdf
+*.docx
+typeform_audit/
+typeform_builder_audit/
+
+# Unrelated earlier exercise
+mystery_api/
